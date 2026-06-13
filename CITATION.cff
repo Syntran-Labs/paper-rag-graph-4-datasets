@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+title: "Graph RAG for Dataset Discovery — Tutorial Notebooks"
+message: >
+  If you use this code, please cite both this repository and the original paper.
+type: software
+authors:
+  - family-names: Sigales
+    given-names: Leonardo
+    affiliation: "Syntran-Labs"
+license: MIT
+repository-code: "https://github.com/Syntran-Labs/paper-rag-graph-4-datasets"
+abstract: >
+  An independent educational implementation of the Graph RAG framework for
+  dataset discovery described in Diamantini et al. (2026).
+  Five Jupyter notebooks reproduce the two-layer Knowledge Graph model,
+  source profiling, KG-enriched query generation (Algorithm 1),
+  preference-oriented ranking (Algorithm 2), and the full end-to-end pipeline.
+  All LLM calls are simulated offline using the exact outputs reported in the paper.
+  Part of the Syntran-Labs Paper Lab series.
+references:
+  - type: article
+    title: "A Graph RAG Approach to Enhance Explainability in Dataset Discovery"
+    authors:
+      - family-names: Diamantini
+        given-names: Claudia
+      - family-names: Mele
+        given-names: Filippo
+      - family-names: Mircoli
+        given-names: Alket
+      - family-names: Potena
+        given-names: Domenico
+      - family-names: Rossetti
+        given-names: Nicola
+      - family-names: Storti
+        given-names: Emanuele
+    journal: "Data Science and Engineering"
+    volume: "11"
+    start: "30"
+    end: "52"
+    year: 2026
+    doi: "10.1007/s41019-025-00313-x"
